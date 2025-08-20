@@ -18,7 +18,7 @@ const ChatForm = ({ onSendMessage }: Props) => {
     <form onSubmit={handleSubmit} className="flex gap-2 mt-4">
       <input
         type="text"
-        className="flex-1 px-4 border-2 py-2 rounded-lg focus:outline-none"
+        className="flex-1 px-4 border-2 border-gray-300 placeholder:text-gray-400 py-2 rounded-lg focus:outline-none"
         placeholder="Type your message here..."
         value={message}
         onChange={(e) => setMessage(e.target.value)}
